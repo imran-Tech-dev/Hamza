@@ -6,7 +6,7 @@ import Footer from '../compent/shared/Footer'
 import Blog from '../compent/ui/Blog'
 import Cards from '../compent/ui/Cards'
 import Projects from '../compent/ui/Projects'
-import Skill from '../compent/ui/skill'
+import Skill from '../compent/ui/Skill'
 import Contactpage from '../compent/ui/Contactpage'
 import Showcase from '../compent/ui/Showcase'
 
