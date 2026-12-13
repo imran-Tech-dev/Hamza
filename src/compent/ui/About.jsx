@@ -1,90 +1,294 @@
-import React from 'react'
+
+import React from "react";
 
 function About() {
   return (
-   <section class="text-gray-600 body-font overflow-hidden">
-  <div class="container px-5 py-24 mx-auto">
-    <div class="lg:w-4/5 mx-auto flex flex-wrap">
-      <img alt="ecommerce" class="lg:w-1/2 w-full lg:h-auto h-64 object-cover object-center rounded" src="https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=880&q=80"/>
-      <div class="lg:w-1/2 w-full lg:pl-10 lg:py-6 mt-6 lg:mt-0">
-        <h2 class="text-sm title-font text-gray-500 tracking-widest">BRAND NAME</h2>
-        <h1 class="text-gray-900 text-3xl title-font font-medium mb-1">The Catcher in the Rye</h1>
-        <div class="flex mb-4">
-          <span class="flex items-center">
-            <svg fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-4 h-4 text-blue-500" viewBox="0 0 24 24">
-              <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path>
-            </svg>
-            <svg fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-4 h-4 text-blue-500" viewBox="0 0 24 24">
-              <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path>
-            </svg>
-            <svg fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-4 h-4 text-blue-500" viewBox="0 0 24 24">
-              <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path>
-            </svg>
-            <svg fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-4 h-4 text-blue-500" viewBox="0 0 24 24">
-              <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path>
-            </svg>
-            <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-4 h-4 text-blue-500" viewBox="0 0 24 24">
-              <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path>
-            </svg>
-            <span class="text-gray-600 ml-3">4 Reviews</span>
-          </span>
-          <span class="flex ml-3 pl-3 py-2 border-l-2 border-gray-200 space-x-2s">
-            <a class="text-gray-500">
-              <svg fill="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-5 h-5" viewBox="0 0 24 24">
-                <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"></path>
-              </svg>
-            </a>
-            <a class="text-gray-500">
-              <svg fill="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-5 h-5" viewBox="0 0 24 24">
-                <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"></path>
-              </svg>
-            </a>
-            <a class="text-gray-500">
-              <svg fill="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-5 h-5" viewBox="0 0 24 24">
-                <path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"></path>
-              </svg>
-            </a>
-          </span>
-        </div>
-        <p class="leading-relaxed">I'm a passionate Full Stack Developer with over 5 years of experience creating modern web applications. I specialize in JavaScript ecosystems including React, Node.js, and modern CSS frameworks.</p>
-        <div class="flex mt-6 items-center pb-5 border-b-2 border-gray-100 mb-5">
-          <div class="flex">
-            <span class="mr-3">Color</span>
-            <button class="border-2 border-gray-300 rounded-full w-6 h-6 focus:outline-none"></button>
-            <button class="border-2 border-gray-300 ml-1 bg-gray-700 rounded-full w-6 h-6 focus:outline-none"></button>
-            <button class="border-2 border-gray-300 ml-1 bg-blue-500 rounded-full w-6 h-6 focus:outline-none"></button>
-          </div>
-          <div class="flex ml-6 items-center">
-            <span class="mr-3">Size</span>
-            <div class="relative">
-              <select class="rounded border appearance-none border-gray-300 py-2 focus:outline-none focus:ring-2 focus:ring-blue-200 focus:border-blue-500 text-base pl-3 pr-10">
-                <option>SM</option>
-                <option>M</option>
-                <option>L</option>
-                <option>XL</option>
-              </select>
-              <span class="absolute right-0 top-0 h-full w-10 text-center text-gray-600 pointer-events-none flex items-center justify-center">
-                <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-4 h-4" viewBox="0 0 24 24">
-                  <path d="M6 9l6 6 6-6"></path>
-                </svg>
-              </span>
+    <>
+      <style>{`
+        .hm-about {
+          position: relative;
+          min-height: 750px;
+          padding: 110px 8%;
+          background: #050b18;
+          color: white;
+          overflow: hidden;
+          font-family: Arial, sans-serif;
+        }
+
+        .hm-about-container {
+          max-width: 1250px;
+          margin: auto;
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          gap: 80px;
+          align-items: center;
+        }
+
+        .hm-about-label {
+          color: #48a5ff;
+          letter-spacing: 4px;
+          font-size: 13px;
+          font-weight: bold;
+          margin-bottom: 20px;
+        }
+
+        .hm-about-text h2 {
+          font-size: clamp(40px, 5vw, 65px);
+          line-height: 1.1;
+          margin-bottom: 25px;
+          letter-spacing: -2px;
+        }
+
+        .hm-about-text h2 span {
+          color: #318bff;
+          text-shadow: 0 0 25px #1677ff66;
+        }
+
+        .hm-about-text p {
+          color: #9aacc7;
+          font-size: 16px;
+          line-height: 1.9;
+          margin-bottom: 20px;
+        }
+
+        .hm-about-info {
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          gap: 18px;
+          margin-top: 35px;
+        }
+
+        .hm-info-box {
+          padding: 20px;
+          border: 1px solid #183c6c;
+          background: linear-gradient(135deg, #0c1d36, #071326);
+          border-radius: 12px;
+          transition: .4s;
+        }
+
+        .hm-info-box:hover {
+          transform: translateY(-7px);
+          border-color: #318bff;
+          box-shadow: 0 10px 30px #1677ff22;
+        }
+
+        .hm-info-box h3 {
+          color: #318bff;
+          font-size: 22px;
+          margin-bottom: 8px;
+        }
+
+        .hm-info-box span {
+          color: #aabbd3;
+          font-size: 13px;
+        }
+
+        .hm-about-btn {
+          display: inline-block;
+          margin-top: 35px;
+          padding: 15px 28px;
+          background: #1677ff;
+          border-radius: 8px;
+          color: white;
+          text-decoration: none;
+          font-weight: bold;
+          transition: .3s;
+          box-shadow: 0 0 20px #1677ff44;
+        }
+
+        .hm-about-btn:hover {
+          transform: translateY(-5px);
+          box-shadow: 0 0 35px #1677ff88;
+        }
+
+        .hm-about-visual {
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          min-height: 450px;
+          perspective: 1000px;
+        }
+
+        .hm-profile-card {
+          width: 320px;
+          height: 390px;
+          position: relative;
+          transform-style: preserve-3d;
+          transform: rotateY(-12deg) rotateX(5deg);
+          border: 1px solid #318bff88;
+          border-radius: 25px;
+          background: linear-gradient(145deg, #10294b, #050d1e);
+          box-shadow: 20px 25px 70px #0008, 0 0 40px #1677ff22;
+          animation: hmFloat 5s ease-in-out infinite;
+          transition: .5s;
+        }
+
+        .hm-profile-card:hover {
+          transform: rotateY(0deg) rotateX(0deg) scale(1.04);
+        }
+
+        .hm-profile-card img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          border-radius: 24px;
+          display: block;
+        }
+
+        .hm-profile-caption {
+          position: absolute;
+          bottom: 0;
+          left: 0;
+          width: 100%;
+          padding: 25px 15px;
+          text-align: center;
+          background: linear-gradient(transparent, #020817);
+          border-radius: 0 0 24px 24px;
+        }
+
+        .hm-profile-caption h3 {
+          font-size: 27px;
+          letter-spacing: 3px;
+        }
+
+        .hm-profile-caption p {
+          color: #69b5ff;
+          margin-top: 10px;
+          font-size: 13px;
+          letter-spacing: 2px;
+        }
+
+        .hm-profile-tag {
+          position: absolute;
+          padding: 12px 18px;
+          background: #0d2546;
+          border: 1px solid #318bff;
+          border-radius: 10px;
+          color: #a9d7ff;
+          font-size: 12px;
+          box-shadow: 0 0 20px #1677ff33;
+        }
+
+        .hm-tag-one { top: 25px; right: -35px; }
+        .hm-tag-two { bottom: 35px; left: -45px; }
+
+        @keyframes hmFloat {
+          0%, 100% { translate: 0 0; }
+          50% { translate: 0 -15px; }
+        }
+
+        @media(max-width: 850px) {
+          .hm-about-container {
+            grid-template-columns: 1fr;
+            gap: 60px;
+          }
+
+          .hm-about-text { text-align: center; }
+          .hm-about-visual { min-height: 420px; }
+          .hm-about-info { text-align: left; }
+        }
+
+        @media(max-width: 480px) {
+          .hm-about { padding: 80px 6%; }
+
+          .hm-profile-card {
+            width: 260px;
+            height: 340px;
+          }
+
+          .hm-tag-one { right: -10px; }
+          .hm-tag-two { left: -10px; }
+        }
+      `}</style>
+
+      <section className="hm-about" id="about">
+
+        <div className="hm-about-container">
+
+          <div className="hm-about-text">
+
+            <div className="hm-about-label">
+              ✦ ABOUT ME
             </div>
+
+            <h2>
+              WHO IS
+              <br />
+              <span>HAMZA?</span>
+            </h2>
+
+            <p>
+              Hello! I'm Hamza, a passionate Web Developer
+              who loves creating modern, creative and
+              professional websites.
+            </p>
+
+            <p>
+              I specialize in frontend and backend development.
+              My goal is to transform creative ideas into
+              beautiful, responsive and user-friendly
+              digital experiences.
+            </p>
+
+            <div className="hm-about-info">
+
+              <div className="hm-info-box">
+                <h3>01</h3>
+                <span>Creative Design</span>
+              </div>
+
+              <div className="hm-info-box">
+                <h3>02</h3>
+                <span>Web Development</span>
+              </div>
+
+              <div className="hm-info-box">
+                <h3>03</h3>
+                <span>Responsive Websites</span>
+              </div>
+
+              <div className="hm-info-box">
+                <h3>04</h3>
+                <span>Modern Technology</span>
+              </div>
+
+            </div>
+
+            <a href="#contact" className="hm-about-btn">
+              Let's Work Together ↗
+            </a>
+
           </div>
+
+          <div className="hm-about-visual">
+
+            <div className="hm-profile-card">
+
+              <img src="/about.png" alt="Hamza About Profile" />
+
+              <div className="hm-profile-caption">
+                <h3>HAMZA</h3>
+                <p>WEB DEVELOPER</p>
+              </div>
+
+              <div className="hm-profile-tag hm-tag-one">
+                ✦ Creative Mind
+              </div>
+
+              <div className="hm-profile-tag hm-tag-two">
+                💻 Developer
+              </div>
+
+            </div>
+
+          </div>
+
         </div>
-        <div class="flex">
-          <span class="title-font font-medium text-2xl text-gray-900">$58.00</span>
-          <button class="flex ml-auto text-white bg-blue-500 border-0 py-2 px-6 focus:outline-none hover:bg-blue-600 rounded">Button</button>
-          <button class="rounded-full w-10 h-10 bg-gray-200 p-0 border-0 inline-flex items-center justify-center text-gray-500 ml-4 duration-300 ease-in-out hover:bg-gray-300">
-            <svg fill="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-5 h-5" viewBox="0 0 24 24">
-              <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"></path>
-            </svg>
-          </button>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-  )
+
+      </section>
+    </>
+  );
 }
 
-export default About
+export default About;
+

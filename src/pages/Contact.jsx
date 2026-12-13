@@ -1,18 +1,17 @@
 import React from 'react'
-import Contactmap from '../compent/ui/map'
+import Contactpage from '../compent/ui/Contactpage'
 import Navbar from '../compent/shared/Navbar'
 import Footer from '../compent/shared/Footer'
-import Cta from '../compent/ui/Cta'
-import Feature from '../compent/ui/Feature'
+import Cards from '../compent/ui/Cards'
 import Blog from '../compent/ui/Blog'
 
 function Contact() {
   return (
     <div>
-      <Contactmap />
+      <Contactpage />
       <Blog />
-      <Feature />
-      <Cta />
+      <Cards />
+     
      
 
     </div>

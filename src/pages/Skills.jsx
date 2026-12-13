@@ -1,17 +1,18 @@
 import React from 'react'
 import Navbar from '../compent/shared/Navbar'
 import Footer from '../compent/shared/Footer'
-import Cta from '../compent/ui/Cta'
-import Team from '../compent/ui/Team'
 import Blog from '../compent/ui/Blog'
+import Skill from '../compent/ui/skill'
+import Cards from '../compent/ui/Cards'
+import Showcase from '../compent/ui/Showcase'
 
 function Skills() {
   return (
     <div>
-     
-      <Team />
+       <Skill />
       <Blog />
-      <Cta />
+      <Cards />
+      <Showcase />
     </div>
   )
 }

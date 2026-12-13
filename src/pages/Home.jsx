@@ -2,14 +2,14 @@ import React from 'react'
 import Navbar from '../compent/shared/Navbar'
 import Hero from '../compent/ui/Hero'
 import About from '../compent/ui/About'
-import Project from '../compent/ui/project'
-import Team from '../compent/ui/Team'
 import Footer from '../compent/shared/Footer'
-import Cta from '../compent/ui/Cta'
-import Contactmap from '../compent/ui/map'
 import Blog from '../compent/ui/Blog'
-import Feature from '../compent/ui/Feature'
-import Contact from './Contact'
+import Cards from '../compent/ui/Cards'
+import Projects from '../compent/ui/Projects'
+import Skill from '../compent/ui/skill'
+import Contactpage from '../compent/ui/Contactpage'
+import Showcase from '../compent/ui/Showcase'
+
 
 
 function Home() {
@@ -17,12 +17,12 @@ function Home() {
     <div>
     <Hero />
     <About />
-    <Project />
+    <Skill />
+    <Projects />
+    <Cards />
+    <Showcase />
     <Blog />
-    <Feature />
-    <Cta />
-    <Contact />
-    <Team />
+    <Contactpage />
     </div>
   )
 }
